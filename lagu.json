@@ -1,1 +1,46 @@
-
+[
+  {
+    "Judul_Lagu": "Dalam Tuhan Kita Bersaudara",
+    "Kategori": "Masa Biasa",
+    "Sub_Kategori": "Pembukaan",
+    "Pengarang": "L. Putut Pudyantoro",
+    "Kode_Buku": "Lagu Pembuka",
+    "Nada_Dasar": "Do = F (4/4)",
+    "Lirik": "Ulangan:\nDalam Tuhan kita bersaudara\nDalam Tuhan kita bersaudara\nDalam Tuhan kita bersaudara\nSekarang dan selamanya\nDalam Tuhan kita bersaudara.\n\nBait 1:\nKasih Tuhan mempersatukan kita\nDalam damai dan sukacita-Nya\nMarilah kita saling mengasihi\nSebagai putra-putri Bapa di surga.",
+    "Link_PDF": "https://cdn.jsdelivr.net/gh/USERNAME_GITHUB/ruang-koor@main/partitur/dalam-tuhan.pdf",
+    "Link_Audio": "https://cdn.jsdelivr.net/gh/USERNAME_GITHUB/ruang-koor@main/audio/dalam-tuhan.mp3"
+  },
+  {
+    "Judul_Lagu": "Malam Kudus (Stille Nacht)",
+    "Kategori": "Hari Besar",
+    "Sub_Kategori": "Natal",
+    "Pengarang": "Franz Xaver Gruber",
+    "Kode_Buku": "PS 452 / MB 343",
+    "Nada_Dasar": "Do = Bb (6/8)",
+    "Lirik": "Bait 1:\nMalam kudus, sunyi senyap\nDunia terlelap\nHanya dua berjaga terus\nAyah bunda mesra dan kudus\nAnak tidur tenang\nAnak tidur tenang.\n\nBait 2:\nMalam kudus, sunyi senyap\nKabar baik menggegap\nBala surga menyanyikannya\nKaum gembala menyaksikannya\nLahir Raja Syalom\nLahir Raja Syalom.",
+    "Link_PDF": "https://drive.google.com/uc?export=download&id=GANTI_ID_PDF_DRIVE",
+    "Link_Audio": ""
+  },
+  {
+    "Judul_Lagu": "Kemuliaan — Misa Kita II",
+    "Kategori": "Ordinarium",
+    "Sub_Kategori": "Gloria",
+    "Pengarang": "Antonius Soetanta, SJ",
+    "Kode_Buku": "PS 349",
+    "Nada_Dasar": "Do = G (2/4)",
+    "Lirik": "Kemuliaan kepada Allah di surga,\ndan damai di bumi kepada orang yang berkenan pada-Nya.\nKami memuji Dikau, kami meluhurkan Dikau,\nkami menyembah Dikau, kami memuliakan Dikau,\nkami bersyukur kepada-Mu, kar'na kemuliaan-Mu yang besar.",
+    "Link_PDF": "https://drive.google.com/uc?export=download&id=GANTI_ID_PDF_DRIVE",
+    "Link_Audio": ""
+  },
+  {
+    "Judul_Lagu": "Ave Maria",
+    "Kategori": "Maria & Devosi",
+    "Sub_Kategori": "Bulan Maria / Rosario",
+    "Pengarang": "Tradisional",
+    "Kode_Buku": "Devosi Maria",
+    "Nada_Dasar": "Do = F (4/4)",
+    "Lirik": "Ave Maria, gratia plena,\nDominus tecum,\nbenedicta tu in mulieribus,\net benedictus fructus ventris tui, Iesus.\n\nSancta Maria, Mater Dei,\nora pro nobis peccatoribus,\nnunc et in hora mortis nostrae. Amen.",
+    "Link_PDF": "https://drive.google.com/uc?export=download&id=GANTI_ID_PDF_DRIVE",
+    "Link_Audio": ""
+  }
+]
