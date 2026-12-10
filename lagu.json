@@ -1,7 +1,7 @@
 [
   {
     "Judul_Lagu": "Hai Dunia Gembiralah - Selamat Hari Natal",
-    "Kategori": "Hari Besar, Maria & Devosi",
+    "Kategori": "Natal",
     "Sub_Kategori": "Natal - Pembukaan",
     "Pengarang": "George Frederic Handel",
     "Arransemen": "Onggo Lukito",
@@ -13,7 +13,7 @@
   },
   {
     "Judul_Lagu": "Juru Selamat Telah Lahir Bagi Kita",
-    "Kategori": "Hari Besar",
+    "Kategori": "Natal",
     "Sub_Kategori": "Natal - Pembukaan",
     "Pengarang": "Yosef Uran jr",
     "Arransemen": "Yosef Uran jr",
@@ -91,7 +91,7 @@
   },
   {
     "Judul_Lagu": "Ina Maria",
-    "Kategori": "Maria & Devosi",
+    "Kategori": "Maria",
     "Sub_Kategori": "Daerah",
     "Pengarang": "Th. Kwaelaga - Adonara",
     "Kode_Buku": "Lagu Maria",
