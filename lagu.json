@@ -197,5 +197,19 @@
     "Audio_Alto": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/ALTO-FELIZ%20NAVIDAD.mp3",
     "Audio_Tenor": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/TENOR-FELIZ%20NAVIDAD.mp3",
     "Audio_Bass": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/BASS-FELIZ%20NAVIDAD.mp3"
+  },
+  {
+    "Judul_Lagu": "Bersorak dan Bergembiralah",
+    "Kategori": "Natal",
+    "Sub_Kategori": "Natal - Pembukaan",
+    "Pengarang": "P. Yustin Genohon, SVD",
+    "Kode_Buku": "Lagu Pembuka",
+    "Nada_Dasar": "Do = D (2/4), Ringan dan Gembira",
+    "Lirik": "REFF:\nBersorak dan bergembiralah kita\nmenyambut Kristus Putera Tunggal Bapa\nyang lahir bagi kita\nMarilah bersama kita menyembah Dia\nyang membawa perdamaian\nJuru Selamat manusia\nRaja surga dan dunia\n\nSOLO:\n1\nMari bersujud dipalungan-Nya\ndipalungan-Nya,\ndalam nada indah\nkita luhurkan Tuhan kita\n\n2\nTuhan t'lah datang menyapa kita\nmenyapa kita\nmembawa harapan\ndamai bagi ciptaan-Nya\n\n3\nBala Malaikat bernyanyi riang\nbernyanyi riang\nmewartakan damai\nkeseluruh penjuru dunia\n\nKOOR:\nGloria, mari kita sembah Tuhan kita\nGloria, Damai Tuhan bersemi didunia.",
+    "Link_PDF": "https://drive.google.com/file/d/1QcpIgIxMwaELd7_3lcYQiwPNUwg9kwW-/view?usp=sharing",
+    "Audio_Sopran": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/SOPRAN-BERSORAK%20DAN%20BERGEMBIRALAH.mp3",
+    "Audio_Alto": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/ALTO-BERSORAK%20DAN%20BERGEMBIRALAH.mp3",
+    "Audio_Tenor": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/TENOR-BERSORAK%20DAN%20BERGEMBIRALAH.mp3",
+    "Audio_Bass": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/BASS-BERSORAK%20DAN%20BERGEMBIRALAH.mp3"
   }
 ]
