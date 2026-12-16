@@ -183,5 +183,19 @@
     "Audio_Tenor 1": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/TENOR1-KRISTUS%20RAJA%20PERKASA.mp3",
     "Audio_Tenor 2": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/TENOR2-KRISTUS%20RAJA%20PERKASA.mp3",
     "Audio_Bass": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/BASS-KRISTUS%20RAJA%20PERKASA.mp3"
+  },
+  {
+    "Judul_Lagu": "Feliz Navidad",
+    "Kategori": "Natal",
+    "Sub_Kategori": "",
+    "Arransemen": "A. Henry Yulianto",
+    "Kode_Buku": "",
+    "Nada_Dasar": "Do = Bes (4/4) Ceria",
+    "Lirik": "INTRO:\nPadam pam pam, padam pam pam, padam pam pam pam (2x)\nFeliz Navidad, Feliz Navidad, Feliz Navidad,\nprospero ano y Felicidad\nFeliz Navidad, Feliz Navidad, Feliz Navidad,\nprospero ano y Felicidad\n\nREFF:\nWe wanna wish you a Merry Christmas (Kami ucapkan Selamat Natal),\nWe wanna wish you a Merry Christmas (Kami ucapkan Selamat Natal)\nWe wanna wish you a Merry Christmas (Kami ucapkan Selamat Natal)\nfrom the bottom of our heart (dari hati terdalam)\nWe wanna wish you a Merry Christmas (Kami ucapkan Selamat Natal)\nWe wanna wish you a Merry Christmas (Kami ucapkan Selamat Natal)\nWe wanna wish you a Merry Christmas (Kami ucapkan Selamat Natal)\nfrom the bottom of our heart (untuk kita semua).",
+    "Link_PDF": "https://drive.google.com/file/d/1IyCDNT0th_sjsRHHNkpDePDgIltgQnCC/view?usp=sharing",
+    "Audio_Sopran": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/SOPRAN-FELIZ%20NAVIDAD.mp3",
+    "Audio_Alto": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/ALTO-FELIZ%20NAVIDAD.mp3",
+    "Audio_Tenor": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/TENOR-FELIZ%20NAVIDAD.mp3",
+    "Audio_Bass": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/BASS-FELIZ%20NAVIDAD.mp3"
   }
 ]
