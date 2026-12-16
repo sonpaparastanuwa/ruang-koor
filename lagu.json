@@ -148,7 +148,12 @@
     "Nada_Dasar": "Do = F (4/4)",
     "Lirik": "Transeamus\nus que Betlehem\net videamus\nhoc verbum quod factum est\nMariam et Yoseph, et in fantem\npositum, in praesipio\nMariam et Yoseph, et in fantem\npositum, in praesipio\n\nGloria in excelsis Deo, in excelsis Deo\n Gloria, Gloria, Gloria, Gloria\nGloria, Gloria, Gloria\net in terra pax hominibus\nBonae voluntatis, Bonae voluntatis, Bonae voluntatis\net in terra pax Gloria.",
     "Link_PDF": "https://drive.google.com/file/d/1T3zudZBWBFcBWeAApQJsDN4E7Cq8cOSg/view?usp=sharing",
-    "Link_Audio": ""
+    "Audio_Sopran": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/SOPRAN-TRANSEAMUS.mp3",
+    "Audio_Alto": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/ALTO-TRANSEAMUS.mp3",
+    "Audio_Tenor 1": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/TENOR1-TRANSEAMUS.mp3",
+    "Audio_Tenor 2": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/TENOR2-TRANSEAMUS.mp3",
+    "Audio_Bass1": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/BASS1-TRANSEAMUS.mp3",
+    "Audio_Bass2": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/BASS2-TRANSEAMUS.mp3"
   },
   {
     "Judul_Lagu": "Kristus Raja Perkasa",
