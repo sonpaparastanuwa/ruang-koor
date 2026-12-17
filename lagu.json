@@ -211,5 +211,19 @@
     "Audio_Alto": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/ALTO-BERSORAK%20DAN%20BERGEMBIRALAH.mp3",
     "Audio_Tenor": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/TENOR-BERSORAK%20DAN%20BERGEMBIRALAH.mp3",
     "Audio_Bass": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/BASS-BERSORAK%20DAN%20BERGEMBIRALAH.mp3"
+  },
+  {
+    "Judul_Lagu": "Gloria In Excelcis Deo",
+    "Kategori": "Natal",
+    "Sub_Kategori": "Natal - Kemuliaan",
+    "Pengarang": "A. Henri Yulianto",
+    "Kode_Buku": "Lagu Kemuliaan",
+    "Nada_Dasar": "Do = Bes (4/4), Ringan, jangan lambat",
+    "Lirik": "Dimalam yang indah, kabar tersiarlah,\ntelah lahir Putera Allah.\nDikandang yang hina, sangat bersahaja,\nYesus Kristus lahir ke dunia.\n\nMarilah semua datang kepada-Nya,\nmembawa persembahan kita.\nBersama gembala serta malaikat-Nya,\nmemuji bayi yang mulia.\n\nGLORIA IN EXCELCIS DEO!\nGLORIA IN EXCELCIS DEO!\nBergegap gempita, bermadah gembira,\nmenyambut kabar sukacita\n\nGLORIA IN EXCELCIS DEO!\nGLORIA IN EXCELCIS DEO!\nBersoraklah dunia, dengan riang ria,\nmenyambut Kristus Putera Bapa.",
+    "Link_PDF": "https://drive.google.com/file/d/1bI17GncY-x1E4RinY-TbBiqljpn_NtBY/view?usp=sharing",
+    "Audio_Sopran": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/SOPRAN-GLORIA%20IN%20EXCELCIS%20DEO.mp3",
+    "Audio_Alto": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/ALTO-GLORIA%20IN%20EXCELCIS%20DEO.mp3",
+    "Audio_Tenor": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/TENOR-GLORIA%20IN%20EXCELCIS%20DEO.mp3",
+    "Audio_Bass": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/BASS-GLORIA%20IN%20EXCELCIS%20DEO.mp3"
   }
 ]
