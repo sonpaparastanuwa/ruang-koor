@@ -230,8 +230,8 @@
     "Judul_Lagu": "O Holy Night - Minuit, Chrétiens (Bahasa Indonesia)",
     "Kategori": "Natal",
     "Sub_Kategori": "Christmas Canticle From French Poem : Minuit, Chrétiens",
-    "Syair": "Paul Widyawan",
-    "Arransemen": "Karl-Edmund Prier",
+    "Music": "Adolphe Charles Adam",
+    "Lyric": "Paul Widyawan",
     "Kode_Buku": "",
     "Nada_Dasar": "Do = C/D (4/4), Andante Maestoso",
     "Lirik": "Malam damai bintang-bintang gemilang,\nmalam lahir-Nya Sang Juru S'lamat.\nLama sudah harkat dunia menghilang,\nsampai hadirnya penabur rahmat.\n\nPenuh harap jiwa kami berseru\nmendambakan cahya fajar baru\n\nWahai kawan dengar armada surga\nSampaikan salam dihari lahir-Nya\nYuhai, malam damai dan tenteram\n(2x)",
@@ -241,5 +241,20 @@
     "Audio_Alto": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/ALTO-O%20HOLY%20NIGHT.mp3",
     "Audio_Tenor": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/TENOR-O%20HOLY%20NIGHT.mp3",
     "Audio_Bass": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/BASS-O%20HOLY%20NIGHT.mp3"
+  },
+  {
+    "Judul_Lagu": "Sanctus",
+    "Kategori": "Natal,Ordinarium",
+    "Sub_Kategori": "Trad/ C. Pustardos",
+    "Syair": "Ordinarium Misa",
+    "Arransemen": "C. Pustardos",
+    "Kode_Buku": "",
+    "Nada_Dasar": "Do = F(4/4)",
+    "Lirik": "Sanctus, Sanctus, Sanctus,\nDominus Deus sabaoth\nPleno sunt caeli, caeli et terra\nGloria tua\n\nHosana in excelsis, hosana in excelsis,\nhosana in excelsis Deo\n\nBenedictus, Benedictus\nqui venit in nomine Domini,\nBenedictus, qui venit in nomine Domini\n\nHosana in excelsis, hosana in excelsis,\nhosana in excelsis Deo",
+    "Link_PDF": "",
+    "Audio_Sopran": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/SOPRAN-SANCTUS%20PUSTARDOS.mp3",
+    "Audio_Alto": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/ALTO-SANCTUS%20PUSTARDOS.mp3",
+    "Audio_Tenor": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/TENOR-SANCTUS%20PUSTARDOS.mp3",
+    "Audio_Bass": "https://cdn.jsdelivr.net/gh/sonpaparastanuwa/ruang-koor@main/audio/BASS-SANCTUS%20PUSTARDOS.mp3"
   }
 ]
